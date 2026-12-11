@@ -1,0 +1,44 @@
+{
+  "version": 8,
+  "name": "Just Street Labels",
+  "metadata": {
+    "mapbox:autocomposite": false,
+    "mapbox:type": "template",
+    "maputnik:renderer": "mbgljs",
+    "openmaptiles:version": "3.x"
+  },
+  "sources": {
+    "openmaptiles": {
+      "type": "vector",
+      "url": "mbtiles://or-wa.mbtiles"
+    }
+  },
+  "glyphs": "{fontstack}/{range}.pbf",
+  "layers": [
+    {
+      "id": "road_major_label",
+      "type": "symbol",
+      "source": "openmaptiles",
+      "source-layer": "transportation_name",
+      "minzoom": 13,
+      "filter": ["==", "$type", "LineString"],
+      "layout": {
+        "symbol-placement": "line",
+        "text-field": "{name}",
+        "text-font": ["Source Sans Pro Regular"],
+        "text-letter-spacing": 0.05,
+        "text-rotation-alignment": "map",
+        "text-size": {"base": 1.4, "stops": [[13, 10], [16, 14], [20, 24]]},
+        "text-transform": "none",
+        "visibility": "visible",
+        "symbol-spacing": 500
+      },
+      "paint": {
+        "text-color": "rgba(92, 93, 93, 1)",
+        "text-halo-color": "hsl(0, 0%, 100%)",
+        "text-halo-width": 2
+      }
+    }
+  ],
+  "id": "just-street-labels"
+}

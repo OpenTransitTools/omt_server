@@ -87,6 +87,28 @@
       }
     },
 
+    "just-street-labels": {
+      "style": "just-street-labels.json",
+      "tilejson": {
+        "type": "overlay",
+        "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
+      }
+    },
+    "trimet-nolabels": {
+      "style": "trimet-nolabels.json",
+      "tilejson": {
+        "type": "overlay",
+        "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
+      }
+    },
+    "trimet-dark-nolabels": {
+      "style": "trimet-dark-nolabels.json",
+      "tilejson": {
+        "type": "overlay",
+        "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
+      }
+    },
+
     "basic": {
       "style": "basic.json",
       "tilejson": {
@@ -138,20 +160,6 @@
     },
     "toner": {
       "style": "toner.json",
-      "tilejson": {
-        "type": "overlay",
-        "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
-      }
-    },
-    "wms": {
-      "style": "wms.json",
-      "tilejson": {
-        "type": "overlay",
-        "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
-      }
-    },
-    "xyz": {
-      "style": "xyz.json",
       "tilejson": {
         "type": "overlay",
         "bounds": [-123.7999989, 44.6800008, -121.500002, 45.9599992]
